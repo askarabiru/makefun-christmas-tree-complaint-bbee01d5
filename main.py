@@ -1,6 +1,6 @@
 """Christmas tree complaint one-line entry for make.fun.
 
-Everyone thanked the stocking.
+Everyone thanked the stocking, not the tree.
 """
 
 import os
